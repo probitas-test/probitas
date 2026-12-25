@@ -22,4 +22,4 @@ Environment Variables:
 Examples:
   probitas cache duckdb
 
-Documentation: https://probitas-test.github.io/
+Documentation: https://probitas.lambdalisue.com/

@@ -8,8 +8,8 @@
  * - Simple validation with thrown errors
  *
  * Documentation:
- * - For humans: https://probitas-test.github.io/
- * - For AI: https://probitas-test.github.io/index.md
+ * - For humans: https://probitas.lambdalisue.com/
+ * - For AI: https://probitas.lambdalisue.com/index.md
  */
 import { scenario } from "@probitas-test/probitas";
 
