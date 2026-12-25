@@ -13,7 +13,7 @@
  * ## Links
  *
  * - [GitHub Repository](https://github.com/probitas-test/probitas)
- * - [Documentation](https://probitas-test.github.io/)
+ * - [Documentation](https://probitas.lambdalisue.com/)
  *
  * ## Installation
  *

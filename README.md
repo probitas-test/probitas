@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://probitas-test.github.io/probitas.png" alt="Probitas Logo" width="200">
+  <img src="https://probitas.lambdalisue.com/probitas.png" alt="Probitas Logo" width="200">
 </p>
 
 <h1 align="center">Probitas</h1>
@@ -8,7 +8,7 @@
 [![JSR](https://jsr.io/badges/@probitas/probitas)](https://jsr.io/@probitas/probitas)
 [![Test](https://github.com/probitas-test/probitas/actions/workflows/test.yml/badge.svg)](https://github.com/probitas-test/probitas/actions/workflows/test.yml)
 [![codecov](https://codecov.io/github/probitas-test/probitas/graph/badge.svg?token=Yu0GPZAMv6)](https://codecov.io/github/probitas-test/probitas)
-[![Docs](https://img.shields.io/badge/docs-probitas--test.github.io-blue)](https://probitas-test.github.io)
+[![Docs](https://img.shields.io/badge/docs-probitas.lambdalisue.com-blue)](https://probitas.lambdalisue.com)
 
 Scenario-based testing & workflow execution framework.
 
@@ -505,8 +505,8 @@ For AI assistants and language models, comprehensive documentation is available
 in machine-readable format:
 
 - **Documentation website**:
-  [probitas-test.github.io](https://probitas-test.github.io)
-- **LLM-optimized**: [llms.txt](https://probitas-test.github.io/llms.txt) -
+  [probitas.lambdalisue.com](https://probitas.lambdalisue.com)
+- **LLM-optimized**: [llms.txt](https://probitas.lambdalisue.com/llms.txt) -
   Structured documentation following the
   [llms.txt standard](https://llmstxt.org/)
 - **Markdown format**: All documentation provides `index.md` files for easy
@@ -515,7 +515,7 @@ in machine-readable format:
 #### API Documentation
 
 For detailed API reference, read the
-[API documentation](https://probitas-test.github.io/api) or the type
+[API documentation](https://probitas.lambdalisue.com/api) or the type
 declarations shipped in the npm package
 (`node_modules/@probitas-test/probitas/dist/**/*.d.ts` after `probitas init` and
 an install). The package is also published to JSR as
