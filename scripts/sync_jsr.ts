@@ -56,6 +56,9 @@ const denoJson = {
   version: manifest.version,
   license: "MIT",
   nodeModulesDir: "none",
+  // Deno ignores versions younger than a day, but a release often follows the
+  // framework packages it needs within minutes. The delay stays for the rest.
+  minimumDependencyAge: { age: "P1D", exclude: ["jsr:@probitas/*"] },
   exports: Object.fromEntries(
     Object.entries(manifest.exports).map(([key, value]) => [key, value.bun]),
   ),
