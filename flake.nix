@@ -11,23 +11,23 @@
       # nixpkgs lags behind Bun releases, and gRPC server streaming over
       # node:http2 needs Bun >= 1.4. Reuse the nixpkgs derivation (patching,
       # completions) with the upstream release binary.
-      bunVersion = "1.4.5";
+      bunVersion = "1.5.0";
       bunSources = {
         x86_64-linux = {
           asset = "bun-linux-x64.zip";
-          hash = "sha256-lFWbO1KJlaSUUvnyQEzsdPLv19BuCgAKjNIUsCw2Zus=";
+          hash = "sha256-qIJw1DASw90L9B8Zd691OFHDg7F5yImuHbqCLENTO44=";
         };
         aarch64-linux = {
           asset = "bun-linux-aarch64.zip";
-          hash = "sha256-GGVqO/DqVkH1eWrkITt1JVV5pwoP3tLzN5M3hVaM34Q=";
+          hash = "sha256-JPAjC8twdHz0iSAZeiK6TgV9Z2NjgaOnZLanf3Bi8Vk=";
         };
         x86_64-darwin = {
           asset = "bun-darwin-x64.zip";
-          hash = "sha256-pJcud4zOS2oZTX0onzJqphV21x2At6U+naLzc5Vm5f0=";
+          hash = "sha256-AvwRv4SuT8D/i2PnRPTiVZmidxCeFE9lsOL0kbyeKdU=";
         };
         aarch64-darwin = {
           asset = "bun-darwin-aarch64.zip";
-          hash = "sha256-tda8LhPK8U5XyJZh6J79Bz/xYWW0G/5DiCYWQQYJzRA=";
+          hash = "sha256-8ZTCyXwYzzseVbW+hrzG8x2PthThltomaYbfRAJ+bmc=";
         };
       };
 
