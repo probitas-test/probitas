@@ -57,7 +57,7 @@ jobs:
       # @probitas-test/probitas lists this workflow as its trusted publisher.
       - run: npm install -g npm@^11.5.1
 
-      - uses: nixbuild/nix-quick-install-action@v35
+      - uses: nixbuild/nix-quick-install-action@v36
       - uses: nicknovitski/nix-develop@v1
 
       - name: Decide the version
