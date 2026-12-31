@@ -136,9 +136,9 @@
     "outdent": "^0.8.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@biomejs/js-api": "6.1.0",
-    "@biomejs/wasm-web": "2.6.11",
+    "@biomejs/wasm-web": "2.6.12",
     "@core/errorutil": "npm:@jsr/core__errorutil@^1.2.1",
     "@core/unknownutil": "npm:@jsr/core__unknownutil@^4.3.0",
     "@dprint/formatter": "0.6.0",
@@ -158,7 +158,7 @@
     "@std/testing": "npm:@jsr/std__testing@^1.0.16",
     "@std/text": "npm:@jsr/std__text@^1.0.17",
     "@types/bun": "^1.5.0",
-    "dprint": "0.67.1",
+    "dprint": "0.67.2",
     "typescript": "7.1.2"
   },
   "publishConfig": {
